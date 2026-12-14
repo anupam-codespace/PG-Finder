@@ -1,8 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 
-// Capacitor Android uses https://localhost as its WebView origin.
-// When testing on a real device over WiFi, the WebView origin may also be
-// null (file://) or the LAN IP. We keep an explicit list + regex fallback.
+
 const ALLOWED_ORIGINS = [
   'capacitor://localhost',
   'https://localhost',
