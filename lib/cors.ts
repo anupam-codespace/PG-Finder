@@ -7,7 +7,6 @@ const ALLOWED_ORIGINS = [
   'http://localhost',
   'http://localhost:3000',
   'http://localhost:3005',
-  // Mac LAN IP — used by Android/iOS device on the same WiFi network
   'http://192.168.29.49:3005',
   'http://192.168.29.49',
 ];
