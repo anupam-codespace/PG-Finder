@@ -52,7 +52,6 @@ function ViewTransition({
   );
 }
 
-// ── Left Panel Headline content per view ──────────────────
 const LEFT_CONTENT: Record<View, { tag: string; title: string; sub: string }> = {
   login: {
     tag: 'Welcome back',
