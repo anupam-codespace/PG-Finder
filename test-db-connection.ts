@@ -5,3 +5,4 @@ async function main() {
   console.log("SUCCESS! Users count:", users.length);
 }
 main().catch(console.error);
+
